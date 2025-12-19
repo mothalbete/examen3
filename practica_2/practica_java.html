@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Web Completa</title>
+    <link rel="stylesheet" href="style_java.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido a mi página</h1>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="columna izquierda">
+            <h2>Lista de elementos</h2>
+            <ul>
+                <li>Primer elemento</li>
+                <li>Segundo elemento</li>
+                <li>Tercer elemento</li>
+            </ul>
+        </section>
+
+        <section class="columna derecha">
+
+            <button id="saludoBtn">Haz clic para saludar</button>
+
+            <h2>Formulario de contacto</h2>
+
+            <form id="formulario">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <script src="practica_java.js"></script>
+</body>
+</html>
